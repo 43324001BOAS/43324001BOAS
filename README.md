@@ -54,7 +54,7 @@ The following languages are detected by GitHub across my project repositories. T
 ## GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=43324001BOAS&show_icons=true&hide_title=true&hide_border=true&theme=transparent)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=43324001BOAS&layout=compact&hide_border=true&theme=transparent)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=43324001BOAS&layout=compact&langs_count=11&hide_border=true&theme=transparent)
 
 ## Connect
 
