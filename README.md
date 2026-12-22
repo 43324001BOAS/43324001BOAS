@@ -2,6 +2,13 @@
 
 I'm a Diploma (D3) student in Computer Technology at Institut Teknologi Del, interested in cybersecurity, IoT, and software development. I enjoy learning through hands-on labs and building practical projects while exploring both offensive and defensive security.
 
+## Projects
+
+- [web-dashboard-andaliman-storage](https://github.com/43324001BOAS/web-dashboard-andaliman-storage)
+- [wifi-security-platform-v2](https://github.com/43324001BOAS/wifi-security-platform-v2)
+- [PA1_HKBP-Tiberias](https://github.com/43324001BOAS/PA1_HKBP-Tiberias)
+- [project-Pabi](https://github.com/43324001BOAS/project-Pabi)
+
 ## Cybersecurity & Security Tools
 
 I have been exploring cybersecurity through lab environments, network analysis, reconnaissance, and security testing.
@@ -53,6 +60,7 @@ These languages are detected by GitHub across my project repositories. Repositor
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -61,7 +69,7 @@ These languages are detected by GitHub across my project repositories. Repositor
 ![Blade](https://img.shields.io/badge/Blade-F05340?style=flat-square&logo=laravel&logoColor=white)
 ![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
-*Based on GitHub language detection for [wifi-security-platform-v2](https://github.com/43324001BOAS/wifi-security-platform-v2), [PA1_HKBP-Tiberias](https://github.com/43324001BOAS/PA1_HKBP-Tiberias), and [project-Pabi](https://github.com/43324001BOAS/project-Pabi).*
+*Based on GitHub language detection for [web-dashboard-andaliman-storage](https://github.com/43324001BOAS/web-dashboard-andaliman-storage), [wifi-security-platform-v2](https://github.com/43324001BOAS/wifi-security-platform-v2), [PA1_HKBP-Tiberias](https://github.com/43324001BOAS/PA1_HKBP-Tiberias), and [project-Pabi](https://github.com/43324001BOAS/project-Pabi).*
 
 ## Certifications
 
