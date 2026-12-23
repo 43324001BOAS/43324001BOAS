@@ -4,6 +4,7 @@ I'm a Diploma (D3) student in Computer Technology at Institut Teknologi Del, int
 
 ## Projects
 
+- [SENTINEL-X](https://github.com/43324001BOAS/sentinel-x) — Malware and threat intelligence analysis platform
 - [web-dashboard-andaliman-storage](https://github.com/43324001BOAS/web-dashboard-andaliman-storage)
 - [wifi-security-platform-v2](https://github.com/43324001BOAS/wifi-security-platform-v2)
 - [PA1_HKBP-Tiberias](https://github.com/43324001BOAS/PA1_HKBP-Tiberias)
@@ -91,8 +92,9 @@ These languages are detected by GitHub across my project repositories. Repositor
 ![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
 ![Blade](https://img.shields.io/badge/Blade-F05340?style=flat-square&logo=laravel&logoColor=white)
 ![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![YARA](https://img.shields.io/badge/YARA-800000?style=flat-square)
 
-*Based on GitHub language detection for [web-dashboard-andaliman-storage](https://github.com/43324001BOAS/web-dashboard-andaliman-storage), [wifi-security-platform-v2](https://github.com/43324001BOAS/wifi-security-platform-v2), [PA1_HKBP-Tiberias](https://github.com/43324001BOAS/PA1_HKBP-Tiberias), and [project-Pabi](https://github.com/43324001BOAS/project-Pabi).*
+*Based on GitHub language detection for [sentinel-x](https://github.com/43324001BOAS/sentinel-x), [web-dashboard-andaliman-storage](https://github.com/43324001BOAS/web-dashboard-andaliman-storage), [wifi-security-platform-v2](https://github.com/43324001BOAS/wifi-security-platform-v2), [PA1_HKBP-Tiberias](https://github.com/43324001BOAS/PA1_HKBP-Tiberias), and [project-Pabi](https://github.com/43324001BOAS/project-Pabi).*
 
 ## Certifications
 
