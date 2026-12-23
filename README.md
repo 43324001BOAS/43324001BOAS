@@ -11,19 +11,42 @@ I'm a Diploma (D3) student in Computer Technology at Institut Teknologi Del, int
 
 ## Cybersecurity & Security Tools
 
-I have been exploring cybersecurity through lab environments, network analysis, reconnaissance, and security testing.
+I have explored cybersecurity tools and concepts through learning activities and authorized lab environments.
 
-**Tools and topics explored**
-- Kali Linux, Nmap, ParamSpider, DNS enumeration, RDAP lookup, Certificate Transparency (crt.sh), and web technology detection
-- Wireshark and TShark, network scanning and traffic analysis
-- ClamAV, YARA rules, and EICAR test files in malware detection labs
+### Network Scanning & Reconnaissance
+
+- Nmap and Zenmap
+- WhatWeb
+- DNS lookup with `dig`
+- Basic HTTP requests with `curl`, for example: `curl -I https://example.com`
+- Gobuster and Netcat (NC)
+
+### Web Security & Testing
+
+- Burp Suite and Nikto
+- ParamSpider
 - DVWA security testing lab
-- Hashcat and Aircrack-ng
 
-**Additional tools I'm exploring**
-- John the Ripper, Gobuster, Nikto, Netcat, and OpenVAS / Greenbone Vulnerability Management
+### Password & Wireless Security
 
-*These describe learning and lab activities, not professional experience or expertise.*
+- Hashcat and John the Ripper
+- Aircrack-ng, Airodump-ng, and Airmon-ng
+
+### Network Traffic Analysis
+
+- Wireshark and TShark
+- Network scanning and traffic analysis
+
+### Malware Detection Labs
+
+- ClamAV and YARA rules
+- EICAR test file for safe antivirus detection testing
+
+### Vulnerability Management
+
+- OpenVAS / Greenbone Vulnerability Management
+
+*These reflect tools and topics explored in learning and lab settings; they do not imply professional experience or expertise.*
 
 ## Programming & Development
 
